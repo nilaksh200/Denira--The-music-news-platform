@@ -4,6 +4,8 @@
 
 ### Autonomous Inshorts-Style Music News & Editorial Platform for Desktop Displays
 
+working link: https://denira-the-music-news-platform-ex6d8hqg4-nilu10.vercel.app/
+
 [![CI Status](https://github.com/nilaksh200/Denira--The-music-news-platform/actions/workflows/ci.yml/badge.svg)](https://github.com/nilaksh200/Denira--The-music-news-platform/actions/workflows/ci.yml)
 [![Hourly Ingestion Cron](https://github.com/nilaksh200/Denira--The-music-news-platform/actions/workflows/ingest.yml/badge.svg)](https://github.com/nilaksh200/Denira--The-music-news-platform/actions/workflows/ingest.yml)
 [![Next.js](https://img.shields.io/badge/Next.js-14_App_Router-black?logo=next.js)](https://nextjs.org/)
